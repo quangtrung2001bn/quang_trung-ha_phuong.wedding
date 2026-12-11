@@ -1,0 +1,75 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Thiep cuoi Quang Trung & Ha Phuong//VI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Đám cưới Quang Trung & Hà Phương
+BEGIN:VEVENT
+UID:qtr-hp-0@thiep-cuoi
+DTSTAMP:20261210T000000Z
+DTSTART:20261223T090000Z
+DTEND:20261223T120000Z
+SUMMARY:Bữa cơm thân mật - Nhà trai (Quang Trung & Hà Phương)
+LOCATION:Tư gia nhà trai\, Thôn Xuân Hội\, Xã Tân Chi\, TP. Bắc
+  Ninh
+DESCRIPTION:Chỉ đường: https://maps.app.goo.gl/TZjxHLqmsZThsQk19?g_
+ st=iz
+URL:https://maps.app.goo.gl/TZjxHLqmsZThsQk19?g_st=iz
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bữa cơm thân mật - Nhà trai (Quang Trung & Hà Phươn
+ g)
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:qtr-hp-1@thiep-cuoi
+DTSTAMP:20261210T000000Z
+DTSTART:20261223T090000Z
+DTEND:20261223T120000Z
+SUMMARY:Bữa cơm thân mật - Nhà gái (Quang Trung & Hà Phương)
+LOCATION:Tư gia nhà gái\, Thôn 4\, Xã Vũ Quý\, Tỉnh Hưng Yên
+DESCRIPTION:Chỉ đường: https://maps.app.goo.gl/obFst1pMnqRAX9BHA?g_
+ st=iz
+URL:https://maps.app.goo.gl/obFst1pMnqRAX9BHA?g_st=iz
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bữa cơm thân mật - Nhà gái (Quang Trung & Hà Phươn
+ g)
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:qtr-hp-2@thiep-cuoi
+DTSTAMP:20261210T000000Z
+DTSTART:20261224T013000Z
+DTEND:20261224T033000Z
+SUMMARY:Lễ Vu Quy - Hà Phương
+LOCATION:Tư gia nhà gái\, Thôn 4\, Xã Vũ Quý\, Tỉnh Hưng Yên
+DESCRIPTION:Chỉ đường: https://maps.app.goo.gl/obFst1pMnqRAX9BHA?g_
+ st=iz
+URL:https://maps.app.goo.gl/obFst1pMnqRAX9BHA?g_st=iz
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lễ Vu Quy - Hà Phương
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:qtr-hp-3@thiep-cuoi
+DTSTAMP:20261210T000000Z
+DTSTART:20261224T030000Z
+DTEND:20261224T053000Z
+SUMMARY:Lễ Thành Hôn - Quang Trung & Hà Phương
+LOCATION:Tư gia nhà trai\, Thôn Xuân Hội\, Xã Tân Chi\, TP. Bắc
+  Ninh
+DESCRIPTION:Chỉ đường: https://maps.app.goo.gl/TZjxHLqmsZThsQk19?g_
+ st=iz
+URL:https://maps.app.goo.gl/TZjxHLqmsZThsQk19?g_st=iz
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lễ Thành Hôn - Quang Trung & Hà Phương
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

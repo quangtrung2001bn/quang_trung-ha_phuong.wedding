@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#4a0c16">
+<title>Thiệp cưới Quang Trung & Hà Phương</title>
+<meta name="description" content="Trân trọng kính mời bạn đến dự lễ cưới của Quang Trung & Hà Phương — 23 & 24/12/2026.">
+<meta property="og:title" content="Thiệp cưới Quang Trung & Hà Phương">
+<meta property="og:description" content="23 & 24.12.2026 · Tân Chi, Bắc Ninh · Vũ Quý, Hưng Yên">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" href="img/photos/hero.jpg?v=27">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%234a0c16'/%3E%3Ctext x='50' y='66' font-size='46' text-anchor='middle' fill='%23ecd29a' font-family='serif' font-style='italic'%3ET%26P%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Great+Vibes&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=ZCOOL+XiaoWei&text=%E5%9B%8D&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=54">
+</head>
+<body class="locked">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="orn" viewBox="0 0 220 24">
+    <g fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round">
+      <path d="M4 12H78M142 12H216"/>
+      <path d="M78 12q7-10 14 0q-7 10-14 0ZM128 12q7-10 14 0q-7 10-14 0Z"/>
+      <path d="M110 2l10 10l-10 10l-10-10Z"/>
+    </g>
+    <circle cx="110" cy="12" r="2.4" fill="currentColor"/>
+  </symbol>
+</svg>
+
+<canvas id="dust" aria-hidden="true"></canvas>
+<div id="progress" aria-hidden="true"></div>
+<button id="autoBtn" class="autoscroll" aria-label="Tự động cuộn trang" hidden><svg class="i-play" viewBox="0 0 24 24"><path d="M6 6l6 6 6-6M6 12l6 6 6-6"/></svg><svg class="i-pause" viewBox="0 0 24 24"><path d="M9 6v12M15 6v12"/></svg></button>
+<button id="musicBtn" class="music" aria-label="Bật/tắt nhạc" hidden><i></i><i></i><i></i><i></i></button>
+<audio id="bgm" loop preload="none" src="audio/Beautiful%20In%20White.mp3"></audio>
+
+<!-- CỔNG HỶ: hai cánh cửa mở ra -->
+<template id="faceTpl">
+  <span class="face-frame"></span>
+  <p class="g-kicker">Thiệp mời cưới</p>
+  <div class="medal"><span class="medal-ring"></span><span class="medal-glow"></span><b>囍</b></div>
+  <p class="g-names">Quang Trung <i>&amp;</i> Hà Phương</p>
+  <p class="g-date">24 · 12 · 2026</p>
+  <p class="g-hint">Chạm để mở thiệp</p>
+</template>
+<div id="gate" class="gate">
+  <div class="gate-light"></div>
+  <div class="leaf l"></div>
+  <div class="leaf r"></div>
+  <button id="btnOpen" class="gate-btn" aria-label="Chạm để mở thiệp"></button>
+</div>
+
+<main id="invite" class="page">
+
+  <!-- ẢNH BÌA -->
+  <header class="hero">
+    <div class="hero-bg" id="heroBg"><img src="img/photos/hero.jpg?v=27" alt="Quang Trung và Hà Phương"></div>
+    <div class="hero-shade"></div>
+    <p class="hero-top a" style="--d:.9s"><span>Thiệp mời cưới</span></p>
+    <div class="hero-txt">
+      <p class="eyebrow a" style="--d:1.2s">Save the Date</p>
+      <h1 class="hero-names">
+        <span class="a" style="--d:1.45s">Quang Trung</span>
+        <i class="a" style="--d:1.75s">&amp;</i>
+        <span class="a" style="--d:1.95s">Hà Phương</span>
+      </h1>
+      <div class="hero-date a" style="--d:2.4s">
+        <span>Thứ Năm</span><b>24</b><span>12 · 2026</span>
+      </div>
+    </div>
+    <div class="scroll-hint a" style="--d:3.2s" aria-hidden="true"><i></i></div>
+  </header>
+
+  <!-- LỜI NGỎ + GIA ĐÌNH + CÔ DÂU CHÚ RỂ -->
+  <section class="sec paper">
+    <svg class="orn rv"><use href="#orn"/></svg>
+    <p class="kicker rv">Trân trọng báo tin</p>
+    <h2 class="title rv">Lễ Thành Hôn</h2>
+    <p class="lead rv">Hai gia đình chúng tôi trân trọng báo tin<br>lễ thành hôn của hai con</p>
+
+    <div class="fam rv">
+      <div>
+        <small>Nhà trai</small>
+        <b>Ông Nguyễn Quang Thành</b>
+        <b>Bà Trịnh Thị Lý</b>
+        <em>Thôn Xuân Hội, Xã Tân Chi<br>TP. Bắc Ninh</em>
+      </div>
+      <i></i>
+      <div>
+        <small>Nhà gái</small>
+        <b>Ông Nguyễn Công Danh</b>
+        <b>Bà Trương Thị Huyền</b>
+        <em>Thôn 4, Xã Vũ Quý<br>Tỉnh Hưng Yên</em>
+      </div>
+    </div>
+
+    <div class="couple">
+      <figure class="who rv left">
+        <div class="arch"><img loading="lazy" src="img/photos/groom.jpg" alt="Chú rể Nguyễn Quang Trung"></div>
+        <figcaption><small>Chú rể</small><b>Nguyễn Quang Trung</b></figcaption>
+      </figure>
+      <span class="xi-seal rv zoom" style="--d:.3s">囍</span>
+      <figure class="who rv right">
+        <div class="arch"><img loading="lazy" src="img/photos/bride.jpg" alt="Cô dâu Nguyễn Thị Hà Phương"></div>
+        <figcaption><small>Cô dâu</small><b>Nguyễn Thị Hà Phương</b></figcaption>
+      </figure>
+    </div>
+
+    <blockquote class="quote rv">
+      “Yêu không phải là nhìn nhau,<br>mà là cùng nhau nhìn về một hướng.”
+      <cite>Antoine de Saint-Exupéry</cite>
+    </blockquote>
+  </section>
+
+  <!-- LỊCH TRÌNH -->
+  <section class="sec wine" id="events">
+    <span class="xi-water" aria-hidden="true">囍</span>
+    <svg class="orn rv"><use href="#orn"/></svg>
+    <p class="kicker rv">Trân trọng kính mời</p>
+    <h2 class="title foil rv">Lịch trình hôn lễ</h2>
+
+    <div class="day">
+      <div class="day-head rv">
+        <b class="foil">23</b>
+        <span><i>Thứ Tư</i><i>Tháng 12 · 2026</i><em>Tức ngày 15 tháng 11 năm Bính Ngọ</em></span>
+      </div>
+      <article class="tk rv">
+        <div class="tk-time"><b>16:00</b><span>Thứ Tư</span></div>
+        <div class="tk-body">
+          <h3>Bữa cơm thân mật</h3>
+          <p class="tk-where">Tư gia nhà trai</p>
+          <p class="tk-addr">Thôn Xuân Hội, Xã Tân Chi<br>TP. Bắc Ninh</p>
+          <a class="tk-map" target="_blank" rel="noopener" href="https://maps.app.goo.gl/TZjxHLqmsZThsQk19?g_st=iz">Chỉ đường</a>
+        </div>
+      </article>
+      <article class="tk rv" style="--d:.12s">
+        <div class="tk-time"><b>16:00</b><span>Thứ Tư</span></div>
+        <div class="tk-body">
+          <h3>Bữa cơm thân mật</h3>
+          <p class="tk-where">Tư gia nhà gái</p>
+          <p class="tk-addr">Thôn 4, Xã Vũ Quý<br>Tỉnh Hưng Yên</p>
+          <a class="tk-map" target="_blank" rel="noopener" href="https://maps.app.goo.gl/obFst1pMnqRAX9BHA?g_st=iz">Chỉ đường</a>
+        </div>
+      </article>
+    </div>
+
+    <div class="day">
+      <div class="day-head rv">
+        <b class="foil">24</b>
+        <span><i>Thứ Năm</i><i>Tháng 12 · 2026</i><em>Tức ngày 16 tháng 11 năm Bính Ngọ</em></span>
+      </div>
+      <article class="tk rv">
+        <div class="tk-time"><b>08:30</b><span>Thứ Năm</span></div>
+        <div class="tk-body">
+          <h3>Lễ Vu Quy</h3>
+          <p class="tk-where">Tư gia nhà gái</p>
+          <p class="tk-addr">Thôn 4, Xã Vũ Quý<br>Tỉnh Hưng Yên</p>
+          <a class="tk-map" target="_blank" rel="noopener" href="https://maps.app.goo.gl/obFst1pMnqRAX9BHA?g_st=iz">Chỉ đường</a>
+        </div>
+      </article>
+      <article class="tk rv" style="--d:.12s">
+        <div class="tk-time"><b>10:00</b><span>Thứ Năm</span></div>
+        <div class="tk-body">
+          <h3>Lễ Thành Hôn</h3>
+          <p class="tk-where">Tư gia nhà trai</p>
+          <p class="tk-addr">Thôn Xuân Hội, Xã Tân Chi<br>TP. Bắc Ninh</p>
+          <a class="tk-map" target="_blank" rel="noopener" href="https://maps.app.goo.gl/TZjxHLqmsZThsQk19?g_st=iz">Chỉ đường</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ĐẾM NGƯỢC + LỊCH -->
+  <section class="sec photo-sec">
+    <div class="ps-bg"><img loading="lazy" src="img/photos/bg-dem.jpg?v=55" alt=""></div>
+    <svg class="orn rv"><use href="#orn"/></svg>
+    <p class="kicker rv">Cùng đếm ngược</p>
+    <h2 class="title foil rv">Ngày chung đôi</h2>
+    <div class="countdown rv">
+      <div><b id="cd-d">--</b><span>Ngày</span></div>
+      <div><b id="cd-h">--</b><span>Giờ</span></div>
+      <div><b id="cd-m">--</b><span>Phút</span></div>
+      <div><b id="cd-s">--</b><span>Giây</span></div>
+    </div>
+    <div class="cal-card rv">
+      <h3>Tháng 12 <i>·</i> 2026</h3>
+      <div class="calendar" id="calendar"></div>
+      <p class="cal-note" id="calNote" hidden><i></i>Hôm nay</p>
+    </div>
+    <p class="rv"><button class="btn line" id="btnIcs" type="button">+ Thêm vào lịch</button></p>
+  </section>
+
+  <!-- ALBUM -->
+  <section class="sec paper album" id="album">
+    <svg class="orn rv"><use href="#orn"/></svg>
+    <p class="kicker rv">Album cưới</p>
+    <h2 class="title rv">Khoảnh khắc<br>của chúng mình</h2>
+    <div class="collage rv">
+      <a class="ph" data-i="2" style="grid-row:span 2"><img loading="lazy" src="img/photos/p03.jpg?v=55" alt="Ảnh cưới"></a>
+      <a class="ph" data-i="8" style="--d:.15s"><img loading="lazy" src="img/photos/c-trang.jpg?v=55" alt="Ảnh cưới"></a>
+      <a class="ph" data-i="17" style="--d:.3s"><img loading="lazy" src="img/photos/c-do.jpg?v=55" alt="Ảnh cưới"></a>
+    </div>
+    <div class="reel rv" id="reel1" data-list="1,2,3,4,5,6,7,8,9,10" data-dir="1"></div>
+    <div class="reel rv" id="reel2" data-list="11,12,13,14,15,16,17,18,19" data-dir="-1"></div>
+    <p class="hint rv">Vuốt ngang để xem · chạm vào ảnh để phóng lớn</p>
+  </section>
+
+  <!-- NHÂN VẬT HOẠT HÌNH -->
+  <section class="sec paper toon-sec">
+    <div class="bubble rv">Mời bạn đến chung vui nhé! 💕</div>
+    <svg id="toon" class="toon rv" viewBox="0 0 320 290" role="img" aria-label="Chú rể và cô dâu hoạt hình nắm tay nhau">
+        <ellipse class="shadow" cx="160" cy="272" rx="120" ry="9" fill="rgba(0,0,0,.12)"/>
+        <g class="hearts" fill="#e0243f">
+          <text class="h1" x="150" y="80" font-size="22">♥</text>
+          <text class="h2" x="172" y="80" font-size="15">♥</text>
+          <text class="h3" x="132" y="80" font-size="13">♥</text>
+        </g>
+        <g class="sp" fill="#d9a441">
+          <text x="30" y="60" font-size="14">✦</text><text x="285" y="90" font-size="16">✦</text><text x="270" y="30" font-size="10">✦</text><text x="40" y="150" font-size="10">✦</text>
+        </g>
+        <g class="duo">
+          <g class="groom">
+            <rect x="88" y="214" width="15" height="44" rx="6" fill="#222"/><rect x="110" y="214" width="15" height="44" rx="6" fill="#222"/>
+            <ellipse cx="92" cy="260" rx="13" ry="6" fill="#111"/><ellipse cx="122" cy="260" rx="13" ry="6" fill="#111"/>
+            <path d="M70 152 Q105 136 140 152 L147 222 L63 222Z" fill="#26262c"/>
+            <path d="M94 143 L105 178 L116 143Z" fill="#fff"/>
+            <path d="M105 148 L92 142 L92 156Z M105 148 L118 142 L118 156Z" fill="#b3122e"/><circle cx="105" cy="148" r="3.5" fill="#8a0c22"/>
+            <path d="M72 158 L63 208" stroke="#26262c" stroke-width="15" stroke-linecap="round"/><circle cx="62" cy="212" r="7.5" fill="#ffdcc2"/>
+            <path d="M138 158 L166 204" stroke="#26262c" stroke-width="15" stroke-linecap="round"/>
+            <rect x="97" y="124" width="16" height="14" fill="#ffdcc2"/>
+            <rect x="94" y="104" width="22" height="50" rx="8" fill="#e4bfa8"/>
+            <g class="head">
+              <ellipse cx="73" cy="98" rx="5.5" ry="8" fill="#ffdcc2"/><ellipse cx="137" cy="98" rx="5.5" ry="8" fill="#ffdcc2"/>
+              <ellipse cx="105" cy="94" rx="32" ry="37" fill="#ffdcc2"/>
+              <path d="M71 90 Q66 52 105 50 Q146 52 139 90 Q134 72 120 68 Q100 76 82 68 Q74 74 71 90Z" fill="#1d1a1c"/>
+              <path d="M84 62 Q96 44 118 54 Q130 58 132 66 Q112 56 84 62Z" fill="#1d1a1c"/>
+              <path d="M82 87 Q90 82 98 86 M112 86 Q120 82 128 87" fill="none" stroke="#1d1a1c" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="90.5" cy="96.5" r="3" fill="#2a1a14"/><circle cx="119.5" cy="96.5" r="3" fill="#2a1a14"/>
+              <circle cx="91.5" cy="95.5" r="1" fill="#fff"/><circle cx="120.5" cy="95.5" r="1" fill="#fff"/>
+              <circle cx="82" cy="112" r="5" fill="#ff9aa2" opacity=".5"/><circle cx="128" cy="112" r="5" fill="#ff9aa2" opacity=".5"/>
+              <path d="M95 112 Q105 123 115 112 Q105 116 95 112Z" fill="#a8243a" stroke="#7a1428" stroke-width="1.5" stroke-linejoin="round"/>
+            </g>
+          </g>
+          <g class="bride">
+            <g class="dress">
+              <path d="M215 150 Q190 160 182 182 Q165 240 138 264 L292 264 Q266 240 248 182 Q240 160 215 150Z" fill="#fff" stroke="#eadcc2" stroke-width="2"/>
+              <path d="M196 186 Q215 200 234 186 M188 214 Q215 232 242 214 M178 240 Q215 262 252 240" fill="none" stroke="#e8cf92" stroke-width="2" stroke-linecap="round"/>
+            </g>
+            <path d="M182 182 Q215 168 248 182" fill="none" stroke="#e8cf92" stroke-width="2"/>
+            <rect x="207" y="126" width="16" height="14" fill="#ffe3cc"/>
+            <path d="M178 66 Q215 48 252 66 Q268 150 262 214 Q244 130 215 76 Q186 130 168 214 Q162 150 178 66Z" fill="#fff" stroke="#eadcc2" stroke-width="1.5" opacity=".85"/>
+            <rect x="204" y="106" width="22" height="48" rx="8" fill="#f0cdbd"/>
+            <g class="head">
+              <path d="M215 52 Q172 54 176 108 Q178 140 168 156 Q196 158 204 142 L226 142 Q234 158 262 156 Q252 140 254 108 Q258 54 215 52Z" fill="#1d1a1c"/>
+              <ellipse cx="215" cy="96" rx="30" ry="35" fill="#ffe3cc"/>
+              <path d="M184 96 Q182 60 215 58 Q250 60 246 96 Q240 74 226 66 Q214 82 196 80 Q188 84 184 96Z" fill="#1d1a1c"/>
+              <path d="M200 98 Q205 94 210 98 M220 98 Q225 94 230 98" fill="none" stroke="#2a1a14" stroke-width="2.4" stroke-linecap="round"/>
+              <ellipse cx="205" cy="101" rx="3.4" ry="4" fill="#2a1a14"/><ellipse cx="225" cy="101" rx="3.4" ry="4" fill="#2a1a14"/>
+              <circle cx="206" cy="99.8" r="1.1" fill="#fff"/><circle cx="226" cy="99.8" r="1.1" fill="#fff"/>
+              <path d="M198 90 Q205 86 211 89 M219 89 Q225 86 232 90" fill="none" stroke="#1d1a1c" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="195" cy="111" r="6" fill="#ff8fa3" opacity=".55"/><circle cx="235" cy="111" r="6" fill="#ff8fa3" opacity=".55"/>
+              <path d="M205 113 Q215 126 225 113 Q215 117 205 113Z" fill="#d6243f" stroke="#a8122e" stroke-width="1.5" stroke-linejoin="round"/>
+              <g transform="translate(240 66)"><circle r="7" fill="#ff8fa3"/><circle r="3" fill="#ffd54f"/></g>
+            </g>
+            <path d="M190 162 L166 204" stroke="#ffe3cc" stroke-width="11" stroke-linecap="round"/>
+            <circle cx="166" cy="206" r="7.5" fill="#ffdcc2"/>
+            <path d="M240 162 L252 200" stroke="#ffe3cc" stroke-width="11" stroke-linecap="round"/>
+            <g class="bouquet">
+              <path d="M254 204 L262 238" stroke="#3f8f4f" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="248" cy="192" r="9" fill="#e0243f"/><circle cx="262" cy="188" r="9" fill="#ff6b81"/><circle cx="256" cy="178" r="9" fill="#b3122e"/><circle cx="270" cy="200" r="8" fill="#ff8fa3"/>
+              <circle cx="248" cy="192" r="3" fill="#ffd54f"/><circle cx="262" cy="188" r="3" fill="#ffd54f"/><circle cx="256" cy="178" r="3" fill="#ffd54f"/>
+            </g>
+            <circle cx="252" cy="203" r="7" fill="#ffdcc2"/>
+          </g>
+        </g>
+      </svg>
+    <p class="toon-cap rv">Quang Trung &amp; Hà Phương đang chờ bạn<small>(chạm vào hai bạn ấy nhé)</small></p>
+  </section>
+
+  <!-- RSVP + LƯU BÚT -->
+  <section class="sec wine" id="rsvp">
+    <svg class="orn rv"><use href="#orn"/></svg>
+    <p class="kicker rv">Gửi lời chúc đến cô dâu chú rể</p>
+    <h2 class="title foil rv">Sổ lưu bút</h2>
+    <form id="rsvpForm" class="form rv" autocomplete="off">
+      <input id="fName" required maxlength="60" placeholder="Tên của bạn">
+      <div class="side-pick" role="radiogroup" aria-label="Bạn là khách bên nào">
+        <label><input type="radio" name="fSide" value="trai" required><span>🤵 Khách nhà trai</span></label>
+        <label><input type="radio" name="fSide" value="gai" required><span>👰 Khách nhà gái</span></label>
+      </div>
+      <input id="fWeb" class="hp" tabindex="-1" autocomplete="off" placeholder="Website">
+      <textarea id="fMsg" required rows="4" maxlength="300" placeholder="Lời chúc của bạn…"></textarea>
+      <button class="btn" type="submit">Gửi lời chúc</button>
+      <p id="thanks" class="thanks" hidden></p>
+    </form>
+
+    <div class="wishes rv" id="wishes" style="margin-top:40px"></div>
+  </section>
+
+  <!-- MỪNG CƯỚI -->
+  <section class="sec paper gift-sec">
+    <svg class="orn rv"><use href="#orn"/></svg>
+    <p class="kicker rv">Gửi trao yêu thương</p>
+    <h2 class="title rv">Hộp mừng cưới</h2>
+    <p class="lead rv">Sự hiện diện của bạn là món quà quý giá nhất.<br>Nếu muốn gửi thêm lời chúc phúc,<br>bạn có thể gửi tại đây.</p>
+    <button class="lixi rv zoom" id="giftBtn" type="button" aria-label="Mở hộp mừng cưới">
+      <span class="lixi-flap"></span><span class="lixi-seal">囍</span><em>Chạm để mở</em>
+    </button>
+    <div class="gifts" id="giftCard" hidden>
+      <div class="gift-card">
+        <img src="img/qr-chu-re.jpg" alt="Mã QR TPBank - Nguyễn Quang Trung">
+        <p><small>Mừng cưới chú rể</small><b>NGUYỄN QUANG TRUNG</b>TPBank · 9627 6888 888</p>
+        <button class="btn sm copy-acc" data-acc="96276888888" type="button">Sao chép số tài khoản</button>
+      </div>
+      <div class="gift-card">
+        <img src="img/qr-co-dau.jpg" alt="Mã QR Vietcombank - Nguyễn Thị Hà Phương">
+        <p><small>Mừng cưới cô dâu</small><b>NGUYỄN THỊ HÀ PHƯƠNG</b>Vietcombank · 1384 903 992</p>
+        <button class="btn sm copy-acc" data-acc="1384903992" type="button">Sao chép số tài khoản</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- LỜI CẢM ƠN -->
+  <footer class="foot">
+    <div class="ps-bg"><img loading="lazy" src="img/photos/foot.jpg" alt=""></div>
+    <span class="foot-xi rv zoom">囍</span>
+    <p class="foot-thanks rv">Trân trọng cảm ơn!</p>
+    <p class="foot-line rv">Sự hiện diện của quý khách<br>là niềm vinh hạnh của gia đình chúng tôi</p>
+    <p class="foot-names rv">Quang Trung <i>&amp;</i> Hà Phương</p>
+    <p class="share-k rv">Chia sẻ thiệp đến người thân</p>
+    <div class="share rv">
+      <a class="sh fb" id="shFb" href="#" target="_blank" rel="noopener" aria-label="Chia sẻ lên Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z" fill="currentColor"/></svg><span>Facebook</span></a>
+      <button class="sh za" id="shZalo" type="button" aria-label="Chia sẻ qua Zalo"><b>Zalo</b><span>Zalo</span></button>
+      <a class="sh ms" id="shMs" href="#" rel="noopener" aria-label="Gửi qua Messenger"><svg viewBox="0 0 24 24"><path d="M12 3C7 3 3 6.7 3 11.3c0 2.6 1.3 4.9 3.3 6.4V21l3-1.7c.8.2 1.7.3 2.7.3 5 0 9-3.7 9-8.3S17 3 12 3zm1 11.1-2.3-2.4-4.4 2.4 4.9-5.2 2.3 2.4 4.4-2.4z" fill="currentColor"/></svg><span>Messenger</span></a>
+      <button class="sh tt" id="shTt" type="button" aria-label="Chia sẻ qua TikTok"><svg viewBox="0 0 24 24"><path d="M16.6 3h-3v12.2a2.7 2.7 0 1 1-2.7-2.7c.3 0 .5 0 .8.1V9.5a5.8 5.8 0 1 0 4.9 5.7V9.1a7 7 0 0 0 4 1.3V7.3a4 4 0 0 1-4-4.3z" fill="currentColor"/></svg><span>TikTok</span></button>
+      <button class="sh cp" id="shCopy" type="button" aria-label="Sao chép link thiệp"><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Sao chép</span></button>
+    </div>
+    <p class="share-msg" id="shareMsg" role="status"></p>
+  </footer>
+</main>
+
+<a class="fab" href="#rsvp" aria-label="Gửi lời chúc">Gửi lời chúc</a>
+
+<div id="lb" class="lb" hidden>
+  <button id="lbX" class="lb-x" aria-label="Đóng">×</button>
+  <button id="lbP" class="lb-nav p" aria-label="Ảnh trước">‹</button>
+  <img id="lbImg" alt="Ảnh cưới">
+  <button id="lbN" class="lb-nav n" aria-label="Ảnh sau">›</button>
+  <span id="lbC" class="lb-c"></span>
+</div>
+
+<script src="js/main.js?v=55"></script>
+</body>
+</html>
