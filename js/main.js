@@ -15,7 +15,7 @@
   /* ---------- Giấy màu ---------- */
   function confetti(n) {
     if (calm) return;
-    var cols = ["#ecd29a", "#c8a055", "#fffaf1", "#a01c2c", "#f7e6b4", "#d42a42"];
+    var cols = window.__confetti || ["#ecd29a", "#c8a055", "#fffaf1", "#a01c2c", "#f7e6b4", "#d42a42"];
     for (var i = 0; i < n; i++) {
       var c = document.createElement("i");
       c.className = "cf";
@@ -118,9 +118,9 @@
         if (p.y < -6) { p.y = H + 6; p.x = Math.random() * W; }
         if (p.x < -6) p.x = W + 6; else if (p.x > W + 6) p.x = -6;
         var a = .18 + .6 * Math.abs(Math.sin(p.p));
-        ctx.fillStyle = "rgba(240,212,150," + (a * .16) + ")";
+        ctx.fillStyle = "rgba(" + (window.__dust ? window.__dust[0] : "240,212,150") + "," + (a * .16) + ")";
         ctx.beginPath(); ctx.arc(p.x, p.y, p.r * 3.4, 0, 6.28); ctx.fill();
-        ctx.fillStyle = "rgba(250,230,180," + a + ")";
+        ctx.fillStyle = "rgba(" + (window.__dust ? window.__dust[1] : "250,230,180") + "," + a + ")";
         ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, 6.28); ctx.fill();
       }
     }
