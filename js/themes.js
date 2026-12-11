@@ -1,7 +1,7 @@
 (function () {
   "use strict";
-  /* Đặt SHOW_PICKER = false (hoặc mở link với ?pick=0) để ẩn nút chọn màu khi gửi thiệp cho khách */
-  var SHOW_PICKER = true;
+  /* SHOW_PICKER = false: ẩn nút chọn màu, thiệp luôn dùng theme mặc định. Đặt true để bật lại nút chọn màu. */
+  var SHOW_PICKER = false;
   var KEY = "thiep-theme";
   var DEFAULT_ID = "hong-pastel";
 
@@ -79,7 +79,7 @@
   function pick() {
     var q = /[?&]theme=([\w-]+)/.exec(location.search);
     if (q) return q[1];
-    try { return localStorage.getItem(KEY) || DEFAULT_ID; } catch (e) { return DEFAULT_ID; }
+    if (!SHOW_PICKER) return DEFAULT_ID;
   }
 
   var panel, btn;
