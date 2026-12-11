@@ -10,7 +10,7 @@
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
     });
   };
-  var calm = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var calm = false; /* luôn bật hiệu ứng trên cả máy tính và điện thoại */
 
   /* ---------- Giấy màu ---------- */
   function confetti(n) {

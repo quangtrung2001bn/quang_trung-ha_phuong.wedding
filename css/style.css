@@ -326,14 +326,6 @@ body.opened .a{animation:up 1.2s cubic-bezier(.2,.7,.2,1) var(--d,0s) forwards}
 
 @media (min-width:481px){.hero{border-radius:0}.medal{width:190px}.medal b{font-size:100px}}
 @media (max-width:359px){.title{font-size:2rem}.tk{--tw:82px}.countdown b{font-size:1.9rem}}
-@media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
-  html{scroll-behavior:auto}
-  /* cổng mở thiệp: luôn giữ hiệu ứng hai cánh mở sang hai bên */
-  .gate .leaf{transition-duration:1.9s,.5s!important}
-  .gate.open .gate-light{animation-duration:2.2s!important}
-}
-
 .toon:not(.vis),.toon:not(.vis) *{animation-play-state:paused!important}
 .calsheet{position:fixed;inset:0;z-index:210;background:rgba(var(--deep-rgb),.72);display:flex;align-items:flex-end;justify-content:center;animation:fade .25s}
 .calsheet[hidden]{display:none}
@@ -390,7 +382,6 @@ body.opened .a{animation:up 1.2s cubic-bezier(.2,.7,.2,1) var(--d,0s) forwards}
 .wbub b{display:block;font:600 .88rem var(--serif);color:var(--gold2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .wbub p{margin-top:1px;font-size:.74rem;line-height:1.4;opacity:.92;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden;overflow-wrap:anywhere}
 .wbub .av.sm{margin-top:2px}
-@media (prefers-reduced-motion:reduce){.wbub{transition:opacity .4s}}
 /* lời chúc được chọn từ bong bóng */
 .wish.hl{animation:wishHl 3.2s ease both;position:relative}
 .wish.hl::after{content:"💌";position:absolute;top:-10px;right:-6px;font-size:1.25rem;animation:hlPop 3.2s ease both}
