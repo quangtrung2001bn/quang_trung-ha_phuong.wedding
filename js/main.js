@@ -232,7 +232,7 @@
   /* ---------- Thêm vào lịch: iPhone/iPad → Lịch Apple (.ics), Android & máy tính → Google Calendar ---------- */
   var CAL = [
     ["Thứ Tư 23/12 · 16:00", "Bữa cơm thân mật - Nhà trai", "20261223T090000Z/20261223T120000Z", "Tư gia nhà trai, Thôn Xuân Hội, Xã Tân Chi, TP. Bắc Ninh", "https://maps.app.goo.gl/TZjxHLqmsZThsQk19?g_st=iz"],
-    ["Thứ Tư 23/12 · 16:00", "Bữa cơm thân mật - Nhà gái", "20261223T090000Z/20261223T120000Z", "Tư gia nhà gái, Thôn 4, Xã Vũ Quý, Tỉnh Hưng Yên", "https://maps.app.goo.gl/obFst1pMnqRAX9BHA?g_st=iz"],
+    ["Thứ Tư 23/12 · 10:30", "Bữa cơm thân mật - Nhà gái", "20261223T033000Z/20261223T063000Z", "Tư gia nhà gái, Thôn 4, Xã Vũ Quý, Tỉnh Hưng Yên", "https://maps.app.goo.gl/obFst1pMnqRAX9BHA?g_st=iz"],
     ["Thứ Năm 24/12 · 08:30", "Lễ Vu Quy", "20261224T013000Z/20261224T033000Z", "Tư gia nhà gái, Thôn 4, Xã Vũ Quý, Tỉnh Hưng Yên", "https://maps.app.goo.gl/obFst1pMnqRAX9BHA?g_st=iz"],
     ["Thứ Năm 24/12 · 10:00", "Lễ Thành Hôn", "20261224T030000Z/20261224T053000Z", "Tư gia nhà trai, Thôn Xuân Hội, Xã Tân Chi, TP. Bắc Ninh", "https://maps.app.goo.gl/TZjxHLqmsZThsQk19?g_st=iz"]
   ];
