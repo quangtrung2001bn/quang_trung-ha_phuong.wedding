@@ -556,7 +556,7 @@
     setTimeout(function () { card.classList.remove("hl"); }, 3200);
   });
 
-  var SHARE_URL = location.href.split("#")[0].split("?")[0];
+  var SHARE_URL = location.href.split("#")[0].split("?")[0].replace(/\/(xem|moi)\/?$/, "/").replace(/index\.html$/, "").replace(/\/?$/, "/") + "xem/";
   var SHARE_TEXT = "Trân trọng mời bạn đến dự lễ cưới của Quang Trung & Hà Phương — 23 & 24/12/2026 💕";
   var isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
   var msgT = null;
