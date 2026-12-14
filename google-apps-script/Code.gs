@@ -2,8 +2,11 @@
 // Sau khi dán: Triển khai > Quản lý bản triển khai > Sửa (biểu tượng bút) > Phiên bản: "Phiên bản mới" > Triển khai
 // Sheet có các tab: "RSVP", "LuuBut" (lời chúc), "TraLoi" (trả lời), "ThaTim" (thả tim), "BiChan" (bản ghi bị chặn spam)
 
+// Chỉ cần điền khi script KHÔNG tạo từ menu của Sheet (script độc lập): ID nằm giữa /d/ và /edit trong link Sheet
+var SHEET_ID = "";
+
 function sheet_(name, headers) {
-  var ss = SpreadsheetApp.getActiveSpreadsheet();
+  var ss = SpreadsheetApp.getActiveSpreadsheet() || SpreadsheetApp.openById(SHEET_ID);
   var sh = ss.getSheetByName(name);
   if (!sh) { sh = ss.insertSheet(name); sh.appendRow(headers); sh.setFrozenRows(1); }
   return sh;
@@ -163,7 +166,7 @@ function guiThongBaoTheoGio() {
         ' <span style="color:#999;font-size:12px">' + fmt(ms(r[0])) + "</span><br>" + h(r[3]) + "</div>";
     });
   }
-  html += '<p style="margin-top:18px"><a href="https://tronglptn1999.github.io/#rsvp" style="color:#a01c2c">Mở sổ lưu bút trên thiệp →</a></p></div>';
+  html += '<p style="margin-top:18px"><a href="https://quangtrung2001bn.github.io/quang_trung-ha_phuong.wedding/#rsvp" style="color:#a01c2c">Mở sổ lưu bút trên thiệp →</a></p></div>';
 
   var parts = [];
   if (newW.length) parts.push(newW.length + " lời chúc mới");

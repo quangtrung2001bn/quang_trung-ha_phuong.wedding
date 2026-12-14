@@ -15,7 +15,7 @@ Sau khi có link, sửa trong `index.html`:
 (để Zalo/Facebook hiện ảnh xem trước khi gửi link)
 
 ## Sổ lưu bút dùng chung (Google Sheet)
-Hiện `SHEET_URL` để trống → lời chúc chỉ lưu trên máy người gửi.
+`SHEET_URL` trong `js/main.js` đã trỏ tới Web App của Google Sheet "Thiệp cưới Trung Phương - Lời chúc" (nếu để trống thì lời chúc chỉ lưu trên máy người gửi). Cách tạo lại:
 1. Tạo Google Sheet mới → Tiện ích mở rộng → Apps Script
 2. Dán nội dung `google-apps-script/Code.gs` → Lưu
 3. Triển khai → Tùy chọn triển khai mới → Ứng dụng web → Quyền truy cập: Bất kỳ ai → Triển khai

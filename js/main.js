@@ -454,12 +454,23 @@
     renderWishes();
   });
   renderWishes();
-  var SHEET_URL = "";
-  if (SHEET_URL) {
+  var SHEET_URL = "https://script.google.com/macros/s/AKfycbweln63CYWTanzBT9g3sGtxG0V_ReQRyaVyfwD0VuL0ICmihZf5fikj0LgBrdgpxqkJaw/exec";
+  function loadWishes() {
     fetch(SHEET_URL).then(function (r) { return r.json(); }).then(function (list) {
       if (Array.isArray(list)) { wishes = list; renderWishes(); }
     }).catch(function () {});
   }
+  /* gửi bù lời chúc còn nằm trên máy khách (gửi lúc chưa nối Google Sheet) rồi mới tải danh sách */
+  function sendPending() {
+    var pending = store.get("rsvp") || [];
+    return Promise.all(pending.map(function (rec) {
+      return fetch(SHEET_URL, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain" }, body: JSON.stringify(rec) })
+        .then(function () {
+          store.set("rsvp", (store.get("rsvp") || []).filter(function (x) { return x.t !== rec.t; }));
+        }).catch(function () {});
+    }));
+  }
+  if (SHEET_URL) sendPending().then(loadWishes);
   /* chống spam */
   var loadedAt = Date.now();
   var deviceId = (store.get("dev") || (function () { var d = Math.random().toString(36).slice(2) + Date.now().toString(36); store.set("dev", d); return d; })());
